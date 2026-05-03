@@ -1,0 +1,4632 @@
+{
+  "titolo": "GUIDA GM2",
+  "difficolta": "Gran Maestro II",
+  "modalita": "Caccia al Tesoro",
+  "fasi": [
+    {
+      "fase": 1,
+      "livelli": [
+        {
+          "livello": 1,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "1.1",
+              "potenza": 24094,
+              "eroi": [
+                {
+                  "id": "menes",
+                  "nome_it": "Menes",
+                  "nome_key": "Menes",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Menes.png",
+                  "src_originale": "Unit_Menes.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 2,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "2.1",
+              "potenza": 14030,
+              "eroi": []
+            }
+          ]
+        },
+        {
+          "livello": 3,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "3.1",
+              "potenza": 32816,
+              "eroi": [
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "plato",
+                  "nome_it": "Platone",
+                  "nome_key": "Plato",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Plato.png",
+                  "src_originale": "Unit_Plato.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 4,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "4.1",
+              "potenza": 35913,
+              "eroi": [
+                {
+                  "id": "king_minos",
+                  "nome_it": "Re Minosse",
+                  "nome_key": "KingMinos",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/KingMinos.png",
+                  "src_originale": "Unit_KingMinos.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 145,
+                  "abilita": 27,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 5,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "5.1",
+              "potenza": 39718,
+              "eroi": [
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 145,
+                  "abilita": 27,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tomoe_gozen",
+                  "nome_it": "Tomoe Gozen",
+                  "nome_key": "TomoeGozen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TomoeGozen.png",
+                  "src_originale": "Unit_TomoeGozen.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 6,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "6.1",
+              "potenza": 22953,
+              "eroi": []
+            }
+          ]
+        },
+        {
+          "livello": 7,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "7.1",
+              "potenza": 30330,
+              "eroi": [
+                {
+                  "id": "hatshepsut",
+                  "nome_it": "Hatshepsut",
+                  "nome_key": "Hatshepsut",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Hatshepsut.png",
+                  "src_originale": "Unit_Hatshepsut.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 8,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "8.1",
+              "potenza": 40143,
+              "eroi": [
+                {
+                  "id": "bessie_coleman",
+                  "nome_it": "Bessie Coleman",
+                  "nome_key": "BessieColeman",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/BessieColeman.png",
+                  "src_originale": "Unit_BessieColeman.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "benjamin_franklin",
+                  "nome_it": "Benjamin Franklin",
+                  "nome_key": "BenjaminFranklin",
+                  "livello": 148,
+                  "abilita": 27,
+                  "img": "img/eroi/BenjaminFranklin.png",
+                  "src_originale": "Unit_BenjaminFranklin.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 9,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "9.1",
+              "potenza": 37263,
+              "eroi": [
+                {
+                  "id": "leonardo_da_vinci",
+                  "nome_it": "Leonardo da Vinci",
+                  "nome_key": "LeonardoDaVinci",
+                  "livello": 149,
+                  "abilita": 27,
+                  "img": "img/eroi/LeonardoDaVinci.png",
+                  "src_originale": "Unit_LeonardoDaVinci.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "van_helsing",
+                  "nome_it": "Abraham Van Helsing",
+                  "nome_key": "VanHelsing",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VanHelsing.png",
+                  "src_originale": "Unit_VanHelsing.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 10,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "10.1",
+              "potenza": 40266,
+              "eroi": [
+                {
+                  "id": "william_wallace",
+                  "nome_it": "William Wallace",
+                  "nome_key": "WilliamWallace",
+                  "livello": 150,
+                  "abilita": 27,
+                  "img": "img/eroi/WilliamWallace.png",
+                  "src_originale": "Unit_WilliamWallace.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "margaret_i_of_denmark",
+                  "nome_it": "Margherita I di Danimarca",
+                  "nome_key": "MargaretIOfDenmark",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/MargaretIOfDenmark.png",
+                  "src_originale": "Unit_MargaretIOfDenmark.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "medusa",
+                  "nome_it": "Medusa",
+                  "nome_key": "Medusa",
+                  "livello": 150,
+                  "abilita": 27,
+                  "img": "img/eroi/Medusa.png",
+                  "src_originale": "Unit_Medusa.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 11,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "11.1",
+              "potenza": 30033,
+              "eroi": [
+                {
+                  "id": "anne_bonny",
+                  "nome_it": "Anne Bonny",
+                  "nome_key": "AnneBonny",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AnneBonny.png",
+                  "src_originale": "Unit_AnneBonny.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tansen",
+                  "nome_it": "Mian Tansen",
+                  "nome_key": "Tansen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Tansen.png",
+                  "src_originale": "Unit_Tansen.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 12,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "12.1",
+              "potenza": 20933,
+              "eroi": [
+                {
+                  "id": "julius_caesar",
+                  "nome_it": "Giulio Cesare",
+                  "nome_key": "JuliusCaesar",
+                  "livello": 151,
+                  "abilita": 28,
+                  "img": "img/eroi/JuliusCaesar.png",
+                  "src_originale": "Unit_JuliusCaesar.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_elizabeth_i",
+                  "nome_it": "Regina Elisabetta I",
+                  "nome_key": "QueenElizabethI",
+                  "livello": 151,
+                  "abilita": 28,
+                  "img": "img/eroi/QueenElizabethI.png",
+                  "src_originale": "Unit_QueenElizabethI.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 13,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "13.1",
+              "potenza": 31533,
+              "eroi": []
+            }
+          ]
+        },
+        {
+          "livello": 14,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "14.1",
+              "potenza": 45700,
+              "eroi": []
+            }
+          ]
+        },
+        {
+          "livello": 15,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "15.1",
+              "potenza": 40101,
+              "eroi": [
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "marie_curie",
+                  "nome_it": "Marie Curie",
+                  "nome_key": "MarieCurie",
+                  "livello": 154,
+                  "abilita": 28,
+                  "img": "img/eroi/MarieCurie.png",
+                  "src_originale": "Unit_MarieCurie.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "vincent_van_gogh",
+                  "nome_it": "Vincent van Gogh",
+                  "nome_key": "VincentVanGogh",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VincentVanGogh.png",
+                  "src_originale": "Unit_VincentVanGogh.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "julius_caesar",
+                  "nome_it": "Giulio Cesare",
+                  "nome_key": "JuliusCaesar",
+                  "livello": 154,
+                  "abilita": 28,
+                  "img": "img/eroi/JuliusCaesar.png",
+                  "src_originale": "Unit_JuliusCaesar.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "marie_curie",
+                  "nome_it": "Marie Curie",
+                  "nome_key": "MarieCurie",
+                  "livello": 154,
+                  "abilita": 28,
+                  "img": "img/eroi/MarieCurie.png",
+                  "src_originale": "Unit_MarieCurie.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 16,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "16.1",
+              "potenza": 50723,
+              "eroi": [
+                {
+                  "id": "amelia_earhart",
+                  "nome_it": "Amelia Earhart",
+                  "nome_key": "AmeliaEarhart",
+                  "livello": 155,
+                  "abilita": 28,
+                  "img": "img/eroi/AmeliaEarhart.png",
+                  "src_originale": "Unit_AmeliaEarhart.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 155,
+                  "abilita": 28,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 17,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "17.1",
+              "potenza": 42600,
+              "eroi": []
+            }
+          ]
+        },
+        {
+          "livello": 18,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "18.1",
+              "potenza": 23975,
+              "eroi": [
+                {
+                  "id": "hercules",
+                  "nome_it": "Ercole",
+                  "nome_key": "Hercules",
+                  "livello": 157,
+                  "abilita": 28,
+                  "img": "img/eroi/Hercules.png",
+                  "src_originale": "Unit_Hercules.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "blackbeard",
+                  "nome_it": "Barbanera",
+                  "nome_key": "Blackbeard",
+                  "livello": 157,
+                  "abilita": 1,
+                  "img": "img/eroi/Blackbeard.png",
+                  "src_originale": "Unit_Blackbeard.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 19,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "19.1",
+              "potenza": 48988,
+              "eroi": [
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 157,
+                  "abilita": 28,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 157,
+                  "abilita": 28,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tiger_lily",
+                  "nome_it": "Giglio Tigrato",
+                  "nome_key": "TigerLily",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TigerLily.png",
+                  "src_originale": "Unit_TigerLily.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 20,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "20.1",
+              "potenza": 51524,
+              "eroi": [
+                {
+                  "id": "charlemagne",
+                  "nome_it": "Carlo Magno",
+                  "nome_key": "Charlemagne",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Charlemagne.png",
+                  "src_originale": "Unit_Charlemagne.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "george_washington",
+                  "nome_it": "George Washington",
+                  "nome_key": "GeorgeWashington",
+                  "livello": 158,
+                  "abilita": 28,
+                  "img": "img/eroi/GeorgeWashington.png",
+                  "src_originale": "Unit_GeorgeWashington.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "albert_einstein",
+                  "nome_it": "Albert Einstein",
+                  "nome_key": "AlbertEinstein",
+                  "livello": 158,
+                  "abilita": 28,
+                  "img": "img/eroi/AlbertEinstein.png",
+                  "src_originale": "Unit_AlbertEinstein.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "plato",
+                  "nome_it": "Platone",
+                  "nome_key": "Plato",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Plato.png",
+                  "src_originale": "Unit_Plato.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 158,
+                  "abilita": 28,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ludwig_van_beethoven",
+                  "nome_it": "Ludwig van Beethoven",
+                  "nome_key": "LudwigVanBeethoven",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LudwigVanBeethoven.png",
+                  "src_originale": "Unit_LudwigVanBeethoven.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "margaret_i_of_denmark",
+                  "nome_it": "Margherita I di Danimarca",
+                  "nome_key": "MargaretIOfDenmark",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/MargaretIOfDenmark.png",
+                  "src_originale": "Unit_MargaretIOfDenmark.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fase": 2,
+      "livelli": [
+        {
+          "livello": 1,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "1.1",
+              "potenza": 36048,
+              "eroi": [
+                {
+                  "id": "dracula",
+                  "nome_it": "Vlad Dracula",
+                  "nome_key": "Dracula",
+                  "livello": 159,
+                  "abilita": 28,
+                  "img": "img/eroi/Dracula.png",
+                  "src_originale": "Unit_Dracula.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "abraham_lincoln",
+                  "nome_it": "Abraham Lincoln",
+                  "nome_key": "AbrahamLincoln",
+                  "livello": 159,
+                  "abilita": 28,
+                  "img": "img/eroi/AbrahamLincoln.png",
+                  "src_originale": "Unit_AbrahamLincoln.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 2,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "2.1",
+              "potenza": 35197,
+              "eroi": [
+                {
+                  "id": "charlemagne",
+                  "nome_it": "Carlo Magno",
+                  "nome_key": "Charlemagne",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Charlemagne.png",
+                  "src_originale": "Unit_Charlemagne.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "qin_shi_huang",
+                  "nome_it": "Qin Shi Huang",
+                  "nome_key": "QinShiHuang",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QinShiHuang.png",
+                  "src_originale": "Unit_QinShiHuang.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tomoe_gozen",
+                  "nome_it": "Tomoe Gozen",
+                  "nome_key": "TomoeGozen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TomoeGozen.png",
+                  "src_originale": "Unit_TomoeGozen.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "george_washington",
+                  "nome_it": "George Washington",
+                  "nome_key": "GeorgeWashington",
+                  "livello": 160,
+                  "abilita": 28,
+                  "img": "img/eroi/GeorgeWashington.png",
+                  "src_originale": "Unit_GeorgeWashington.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "jane_austen",
+                  "nome_it": "Jane Austen",
+                  "nome_key": "JaneAusten",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/JaneAusten.png",
+                  "src_originale": "Unit_JaneAusten.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 3,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "3.1",
+              "potenza": 43148,
+              "eroi": [
+                {
+                  "id": "medusa",
+                  "nome_it": "Medusa",
+                  "nome_key": "Medusa",
+                  "livello": 161,
+                  "abilita": 28,
+                  "img": "img/eroi/Medusa.png",
+                  "src_originale": "Unit_Medusa.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "florence_nightingale",
+                  "nome_it": "Florence Nightingale",
+                  "nome_key": "FlorenceNightingale",
+                  "livello": 161,
+                  "abilita": 28,
+                  "img": "img/eroi/FlorenceNightingale.png",
+                  "src_originale": "Unit_FlorenceNightingale.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 161,
+                  "abilita": 28,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hatshepsut",
+                  "nome_it": "Hatshepsut",
+                  "nome_key": "Hatshepsut",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Hatshepsut.png",
+                  "src_originale": "Unit_Hatshepsut.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tiger_lily",
+                  "nome_it": "Giglio Tigrato",
+                  "nome_key": "TigerLily",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TigerLily.png",
+                  "src_originale": "Unit_TigerLily.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 4,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "4.1",
+              "potenza": 39321,
+              "eroi": [
+                {
+                  "id": "plato",
+                  "nome_it": "Platone",
+                  "nome_key": "Plato",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Plato.png",
+                  "src_originale": "Unit_Plato.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tansen",
+                  "nome_it": "Mian Tansen",
+                  "nome_key": "Tansen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Tansen.png",
+                  "src_originale": "Unit_Tansen.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "william_wallace",
+                  "nome_it": "William Wallace",
+                  "nome_key": "WilliamWallace",
+                  "livello": 162,
+                  "abilita": 29,
+                  "img": "img/eroi/WilliamWallace.png",
+                  "src_originale": "Unit_WilliamWallace.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ramses_i_i",
+                  "nome_it": "Ramses II",
+                  "nome_key": "RamsesII",
+                  "livello": 162,
+                  "abilita": 29,
+                  "img": "img/eroi/RamsesII.png",
+                  "src_originale": "Unit_RamsesII.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 5,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "5.1",
+              "potenza": 51045,
+              "eroi": [
+                {
+                  "id": "abraham_lincoln",
+                  "nome_it": "Abraham Lincoln",
+                  "nome_key": "AbrahamLincoln",
+                  "livello": 163,
+                  "abilita": 29,
+                  "img": "img/eroi/AbrahamLincoln.png",
+                  "src_originale": "Unit_AbrahamLincoln.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 163,
+                  "abilita": 29,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hatshepsut",
+                  "nome_it": "Hatshepsut",
+                  "nome_key": "Hatshepsut",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Hatshepsut.png",
+                  "src_originale": "Unit_Hatshepsut.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 163,
+                  "abilita": 29,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 163,
+                  "abilita": 29,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "spartacus",
+                  "nome_it": "Spartaco",
+                  "nome_key": "Spartacus",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Spartacus.png",
+                  "src_originale": "Unit_Spartacus.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 6,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "6.1",
+              "potenza": 52106,
+              "eroi": [
+                {
+                  "id": "lagertha",
+                  "nome_it": "Lagertha",
+                  "nome_key": "Lagertha",
+                  "livello": 163,
+                  "abilita": 29,
+                  "img": "img/eroi/Lagertha.png",
+                  "src_originale": "Unit_Lagertha.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 7,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "7.1",
+              "potenza": 48201,
+              "eroi": [
+                {
+                  "id": "vincent_van_gogh",
+                  "nome_it": "Vincent van Gogh",
+                  "nome_key": "VincentVanGogh",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VincentVanGogh.png",
+                  "src_originale": "Unit_VincentVanGogh.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "vincent_van_gogh",
+                  "nome_it": "Vincent van Gogh",
+                  "nome_key": "VincentVanGogh",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VincentVanGogh.png",
+                  "src_originale": "Unit_VincentVanGogh.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "leonardo_da_vinci",
+                  "nome_it": "Leonardo da Vinci",
+                  "nome_key": "LeonardoDaVinci",
+                  "livello": 164,
+                  "abilita": 29,
+                  "img": "img/eroi/LeonardoDaVinci.png",
+                  "src_originale": "Unit_LeonardoDaVinci.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "achilles",
+                  "nome_it": "Achille",
+                  "nome_key": "Achilles",
+                  "livello": 164,
+                  "abilita": 29,
+                  "img": "img/eroi/Achilles.png",
+                  "src_originale": "Unit_Achilles.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "achilles",
+                  "nome_it": "Achille",
+                  "nome_key": "Achilles",
+                  "livello": 164,
+                  "abilita": 29,
+                  "img": "img/eroi/Achilles.png",
+                  "src_originale": "Unit_Achilles.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 8,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "8.1",
+              "potenza": 42955,
+              "eroi": [
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "florence_nightingale",
+                  "nome_it": "Florence Nightingale",
+                  "nome_key": "FlorenceNightingale",
+                  "livello": 165,
+                  "abilita": 29,
+                  "img": "img/eroi/FlorenceNightingale.png",
+                  "src_originale": "Unit_FlorenceNightingale.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_x_i_v",
+                  "nome_it": "Luigi XIV",
+                  "nome_key": "LouisXIV",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisXIV.png",
+                  "src_originale": "Unit_LouisXIV.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "amelia_earhart",
+                  "nome_it": "Amelia Earhart",
+                  "nome_key": "AmeliaEarhart",
+                  "livello": 165,
+                  "abilita": 29,
+                  "img": "img/eroi/AmeliaEarhart.png",
+                  "src_originale": "Unit_AmeliaEarhart.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 9,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "9.1",
+              "potenza": 54175,
+              "eroi": [
+                {
+                  "id": "sir_lancelot",
+                  "nome_it": "Sir Lancillotto",
+                  "nome_key": "SirLancelot",
+                  "livello": 166,
+                  "abilita": 29,
+                  "img": "img/eroi/SirLancelot.png",
+                  "src_originale": "Unit_SirLancelot.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "king_minos",
+                  "nome_it": "Re Minosse",
+                  "nome_key": "KingMinos",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/KingMinos.png",
+                  "src_originale": "Unit_KingMinos.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 166,
+                  "abilita": 29,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 10,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "10.1",
+              "potenza": 62961,
+              "eroi": [
+                {
+                  "id": "alexander_the_great",
+                  "nome_it": "Alessandro Magno",
+                  "nome_key": "AlexanderTheGreat",
+                  "livello": 167,
+                  "abilita": 29,
+                  "img": "img/eroi/AlexanderTheGreat.png",
+                  "src_originale": "Unit_AlexanderTheGreat.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 167,
+                  "abilita": 29,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "amelia_earhart",
+                  "nome_it": "Amelia Earhart",
+                  "nome_key": "AmeliaEarhart",
+                  "livello": 167,
+                  "abilita": 29,
+                  "img": "img/eroi/AmeliaEarhart.png",
+                  "src_originale": "Unit_AmeliaEarhart.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 167,
+                  "abilita": 29,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "achilles",
+                  "nome_it": "Achille",
+                  "nome_key": "Achilles",
+                  "livello": 167,
+                  "abilita": 29,
+                  "img": "img/eroi/Achilles.png",
+                  "src_originale": "Unit_Achilles.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "charlemagne",
+                  "nome_it": "Carlo Magno",
+                  "nome_key": "Charlemagne",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Charlemagne.png",
+                  "src_originale": "Unit_Charlemagne.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 11,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "11.1",
+              "potenza": 39369,
+              "eroi": [
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "plato",
+                  "nome_it": "Platone",
+                  "nome_key": "Plato",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Plato.png",
+                  "src_originale": "Unit_Plato.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 168,
+                  "abilita": 29,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "leif_erikson",
+                  "nome_it": "Leif Erikson",
+                  "nome_key": "LeifErikson",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LeifErikson.png",
+                  "src_originale": "Unit_LeifErikson.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 12,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "12.1",
+              "potenza": 42817,
+              "eroi": [
+                {
+                  "id": "ludwig_van_beethoven",
+                  "nome_it": "Ludwig van Beethoven",
+                  "nome_key": "LudwigVanBeethoven",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LudwigVanBeethoven.png",
+                  "src_originale": "Unit_LudwigVanBeethoven.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ada_lovelace",
+                  "nome_it": "Ada Lovelace",
+                  "nome_key": "AdaLovelace",
+                  "livello": 60,
+                  "abilita": 15,
+                  "img": "img/eroi/AdaLovelace.png",
+                  "src_originale": "Unit_AdaLovelace.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "qin_shi_huang",
+                  "nome_it": "Qin Shi Huang",
+                  "nome_key": "QinShiHuang",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QinShiHuang.png",
+                  "src_originale": "Unit_QinShiHuang.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 169,
+                  "abilita": 29,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "alexander_the_great",
+                  "nome_it": "Alessandro Magno",
+                  "nome_key": "AlexanderTheGreat",
+                  "livello": 169,
+                  "abilita": 29,
+                  "img": "img/eroi/AlexanderTheGreat.png",
+                  "src_originale": "Unit_AlexanderTheGreat.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 13,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "13.1",
+              "potenza": 39939,
+              "eroi": [
+                {
+                  "id": "marie_curie",
+                  "nome_it": "Marie Curie",
+                  "nome_key": "MarieCurie",
+                  "livello": 170,
+                  "abilita": 29,
+                  "img": "img/eroi/MarieCurie.png",
+                  "src_originale": "Unit_MarieCurie.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_pasteur",
+                  "nome_it": "Louis Pasteur",
+                  "nome_key": "LouisPasteur",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisPasteur.png",
+                  "src_originale": "Unit_LouisPasteur.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "van_helsing",
+                  "nome_it": "Abraham Van Helsing",
+                  "nome_key": "VanHelsing",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VanHelsing.png",
+                  "src_originale": "Unit_VanHelsing.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dracula",
+                  "nome_it": "Vlad Dracula",
+                  "nome_key": "Dracula",
+                  "livello": 170,
+                  "abilita": 29,
+                  "img": "img/eroi/Dracula.png",
+                  "src_originale": "Unit_Dracula.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 14,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "14.1",
+              "potenza": 44698,
+              "eroi": [
+                {
+                  "id": "mozart",
+                  "nome_it": "Wolfgang Amadeus Mozart",
+                  "nome_key": "Mozart",
+                  "livello": 170,
+                  "abilita": 1,
+                  "img": "img/eroi/Mozart.png",
+                  "src_originale": "Unit_Mozart.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "mozart",
+                  "nome_it": "Wolfgang Amadeus Mozart",
+                  "nome_key": "Mozart",
+                  "livello": 170,
+                  "abilita": 1,
+                  "img": "img/eroi/Mozart.png",
+                  "src_originale": "Unit_Mozart.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 15,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "15.1",
+              "potenza": 51204,
+              "eroi": [
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 171,
+                  "abilita": 29,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "albert_einstein",
+                  "nome_it": "Albert Einstein",
+                  "nome_key": "AlbertEinstein",
+                  "livello": 171,
+                  "abilita": 29,
+                  "img": "img/eroi/AlbertEinstein.png",
+                  "src_originale": "Unit_AlbertEinstein.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 171,
+                  "abilita": 29,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 171,
+                  "abilita": 29,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "florence_nightingale",
+                  "nome_it": "Florence Nightingale",
+                  "nome_key": "FlorenceNightingale",
+                  "livello": 171,
+                  "abilita": 29,
+                  "img": "img/eroi/FlorenceNightingale.png",
+                  "src_originale": "Unit_FlorenceNightingale.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "margaret_i_of_denmark",
+                  "nome_it": "Margherita I di Danimarca",
+                  "nome_key": "MargaretIOfDenmark",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/MargaretIOfDenmark.png",
+                  "src_originale": "Unit_MargaretIOfDenmark.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 16,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "16.1",
+              "potenza": 62983,
+              "eroi": [
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 172,
+                  "abilita": 30,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "medusa",
+                  "nome_it": "Medusa",
+                  "nome_key": "Medusa",
+                  "livello": 172,
+                  "abilita": 30,
+                  "img": "img/eroi/Medusa.png",
+                  "src_originale": "Unit_Medusa.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 172,
+                  "abilita": 30,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tiger_lily",
+                  "nome_it": "Giglio Tigrato",
+                  "nome_key": "TigerLily",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TigerLily.png",
+                  "src_originale": "Unit_TigerLily.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 17,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "17.1",
+              "potenza": 62766,
+              "eroi": [
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "leif_erikson",
+                  "nome_it": "Leif Erikson",
+                  "nome_key": "LeifErikson",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LeifErikson.png",
+                  "src_originale": "Unit_LeifErikson.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sir_lancelot",
+                  "nome_it": "Sir Lancillotto",
+                  "nome_key": "SirLancelot",
+                  "livello": 173,
+                  "abilita": 30,
+                  "img": "img/eroi/SirLancelot.png",
+                  "src_originale": "Unit_SirLancelot.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "philip_i_i_of_macedon",
+                  "nome_it": "Filippo II di Macedonia",
+                  "nome_key": "PhilipIIOfMacedon",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/PhilipIIOfMacedon.png",
+                  "src_originale": "Unit_PhilipIIOfMacedon.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 173,
+                  "abilita": 30,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 18,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "18.1",
+              "potenza": 41035,
+              "eroi": [
+                {
+                  "id": "confucius",
+                  "nome_it": "Confucio",
+                  "nome_key": "Confucius",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Confucius.png",
+                  "src_originale": "Unit_Confucius.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "confucius",
+                  "nome_it": "Confucio",
+                  "nome_key": "Confucius",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Confucius.png",
+                  "src_originale": "Unit_Confucius.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_pasteur",
+                  "nome_it": "Louis Pasteur",
+                  "nome_key": "LouisPasteur",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisPasteur.png",
+                  "src_originale": "Unit_LouisPasteur.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "thomas_alva_edison",
+                  "nome_it": "Thomas Alva Edison",
+                  "nome_key": "ThomasAlvaEdison",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/ThomasAlvaEdison.png",
+                  "src_originale": "Unit_ThomasAlvaEdison.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "thomas_alva_edison",
+                  "nome_it": "Thomas Alva Edison",
+                  "nome_key": "ThomasAlvaEdison",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/ThomasAlvaEdison.png",
+                  "src_originale": "Unit_ThomasAlvaEdison.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 19,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "19.1",
+              "potenza": 57364,
+              "eroi": [
+                {
+                  "id": "julius_caesar",
+                  "nome_it": "Giulio Cesare",
+                  "nome_key": "JuliusCaesar",
+                  "livello": 175,
+                  "abilita": 30,
+                  "img": "img/eroi/JuliusCaesar.png",
+                  "src_originale": "Unit_JuliusCaesar.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hercules",
+                  "nome_it": "Ercole",
+                  "nome_key": "Hercules",
+                  "livello": 175,
+                  "abilita": 30,
+                  "img": "img/eroi/Hercules.png",
+                  "src_originale": "Unit_Hercules.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "van_helsing",
+                  "nome_it": "Abraham Van Helsing",
+                  "nome_key": "VanHelsing",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VanHelsing.png",
+                  "src_originale": "Unit_VanHelsing.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_elizabeth_i",
+                  "nome_it": "Regina Elisabetta I",
+                  "nome_key": "QueenElizabethI",
+                  "livello": 175,
+                  "abilita": 30,
+                  "img": "img/eroi/QueenElizabethI.png",
+                  "src_originale": "Unit_QueenElizabethI.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "menes",
+                  "nome_it": "Menes",
+                  "nome_key": "Menes",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Menes.png",
+                  "src_originale": "Unit_Menes.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 20,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "20.1",
+              "potenza": 62793,
+              "eroi": [
+                {
+                  "id": "abraham_lincoln",
+                  "nome_it": "Abraham Lincoln",
+                  "nome_key": "AbrahamLincoln",
+                  "livello": 176,
+                  "abilita": 30,
+                  "img": "img/eroi/AbrahamLincoln.png",
+                  "src_originale": "Unit_AbrahamLincoln.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hercules",
+                  "nome_it": "Ercole",
+                  "nome_key": "Hercules",
+                  "livello": 176,
+                  "abilita": 30,
+                  "img": "img/eroi/Hercules.png",
+                  "src_originale": "Unit_Hercules.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "bessie_coleman",
+                  "nome_it": "Bessie Coleman",
+                  "nome_key": "BessieColeman",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/BessieColeman.png",
+                  "src_originale": "Unit_BessieColeman.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "lagertha",
+                  "nome_it": "Lagertha",
+                  "nome_key": "Lagertha",
+                  "livello": 176,
+                  "abilita": 30,
+                  "img": "img/eroi/Lagertha.png",
+                  "src_originale": "Unit_Lagertha.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_elizabeth_i",
+                  "nome_it": "Regina Elisabetta I",
+                  "nome_key": "QueenElizabethI",
+                  "livello": 176,
+                  "abilita": 30,
+                  "img": "img/eroi/QueenElizabethI.png",
+                  "src_originale": "Unit_QueenElizabethI.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "benjamin_franklin",
+                  "nome_it": "Benjamin Franklin",
+                  "nome_key": "BenjaminFranklin",
+                  "livello": 176,
+                  "abilita": 30,
+                  "img": "img/eroi/BenjaminFranklin.png",
+                  "src_originale": "Unit_BenjaminFranklin.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_pasteur",
+                  "nome_it": "Louis Pasteur",
+                  "nome_key": "LouisPasteur",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisPasteur.png",
+                  "src_originale": "Unit_LouisPasteur.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fase": 3,
+      "livelli": [
+        {
+          "livello": 1,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "1.1",
+              "potenza": 41600,
+              "eroi": [
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 176,
+                  "abilita": 30,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tomoe_gozen",
+                  "nome_it": "Tomoe Gozen",
+                  "nome_key": "TomoeGozen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TomoeGozen.png",
+                  "src_originale": "Unit_TomoeGozen.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tomoe_gozen",
+                  "nome_it": "Tomoe Gozen",
+                  "nome_key": "TomoeGozen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TomoeGozen.png",
+                  "src_originale": "Unit_TomoeGozen.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tomoe_gozen",
+                  "nome_it": "Tomoe Gozen",
+                  "nome_key": "TomoeGozen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TomoeGozen.png",
+                  "src_originale": "Unit_TomoeGozen.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 2,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "2.1",
+              "potenza": 43153,
+              "eroi": [
+                {
+                  "id": "menes",
+                  "nome_it": "Menes",
+                  "nome_key": "Menes",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Menes.png",
+                  "src_originale": "Unit_Menes.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "menes",
+                  "nome_it": "Menes",
+                  "nome_key": "Menes",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Menes.png",
+                  "src_originale": "Unit_Menes.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 177,
+                  "abilita": 30,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "leonardo_da_vinci",
+                  "nome_it": "Leonardo da Vinci",
+                  "nome_key": "LeonardoDaVinci",
+                  "livello": 177,
+                  "abilita": 30,
+                  "img": "img/eroi/LeonardoDaVinci.png",
+                  "src_originale": "Unit_LeonardoDaVinci.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 3,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "3.1",
+              "potenza": 52105,
+              "eroi": [
+                {
+                  "id": "anne_bonny",
+                  "nome_it": "Anne Bonny",
+                  "nome_key": "AnneBonny",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AnneBonny.png",
+                  "src_originale": "Unit_AnneBonny.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ramses_i_i",
+                  "nome_it": "Ramses II",
+                  "nome_key": "RamsesII",
+                  "livello": 178,
+                  "abilita": 30,
+                  "img": "img/eroi/RamsesII.png",
+                  "src_originale": "Unit_RamsesII.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "philip_i_i_of_macedon",
+                  "nome_it": "Filippo II di Macedonia",
+                  "nome_key": "PhilipIIOfMacedon",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/PhilipIIOfMacedon.png",
+                  "src_originale": "Unit_PhilipIIOfMacedon.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "albert_einstein",
+                  "nome_it": "Albert Einstein",
+                  "nome_key": "AlbertEinstein",
+                  "livello": 178,
+                  "abilita": 30,
+                  "img": "img/eroi/AlbertEinstein.png",
+                  "src_originale": "Unit_AlbertEinstein.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tansen",
+                  "nome_it": "Mian Tansen",
+                  "nome_key": "Tansen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Tansen.png",
+                  "src_originale": "Unit_Tansen.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 4,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "4.1",
+              "potenza": 57018,
+              "eroi": [
+                {
+                  "id": "thomas_alva_edison",
+                  "nome_it": "Thomas Alva Edison",
+                  "nome_key": "ThomasAlvaEdison",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/ThomasAlvaEdison.png",
+                  "src_originale": "Unit_ThomasAlvaEdison.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "thomas_alva_edison",
+                  "nome_it": "Thomas Alva Edison",
+                  "nome_key": "ThomasAlvaEdison",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/ThomasAlvaEdison.png",
+                  "src_originale": "Unit_ThomasAlvaEdison.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_pasteur",
+                  "nome_it": "Louis Pasteur",
+                  "nome_key": "LouisPasteur",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisPasteur.png",
+                  "src_originale": "Unit_LouisPasteur.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dracula",
+                  "nome_it": "Vlad Dracula",
+                  "nome_key": "Dracula",
+                  "livello": 179,
+                  "abilita": 30,
+                  "img": "img/eroi/Dracula.png",
+                  "src_originale": "Unit_Dracula.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "marie_curie",
+                  "nome_it": "Marie Curie",
+                  "nome_key": "MarieCurie",
+                  "livello": 179,
+                  "abilita": 30,
+                  "img": "img/eroi/MarieCurie.png",
+                  "src_originale": "Unit_MarieCurie.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 5,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "5.1",
+              "potenza": 53299,
+              "eroi": [
+                {
+                  "id": "king_minos",
+                  "nome_it": "Re Minosse",
+                  "nome_key": "KingMinos",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/KingMinos.png",
+                  "src_originale": "Unit_KingMinos.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sir_lancelot",
+                  "nome_it": "Sir Lancillotto",
+                  "nome_key": "SirLancelot",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/SirLancelot.png",
+                  "src_originale": "Unit_SirLancelot.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "medusa",
+                  "nome_it": "Medusa",
+                  "nome_key": "Medusa",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/Medusa.png",
+                  "src_originale": "Unit_Medusa.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "florence_nightingale",
+                  "nome_it": "Florence Nightingale",
+                  "nome_key": "FlorenceNightingale",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/FlorenceNightingale.png",
+                  "src_originale": "Unit_FlorenceNightingale.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ludwig_van_beethoven",
+                  "nome_it": "Ludwig van Beethoven",
+                  "nome_key": "LudwigVanBeethoven",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LudwigVanBeethoven.png",
+                  "src_originale": "Unit_LudwigVanBeethoven.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 6,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "6.1",
+              "potenza": 38728,
+              "eroi": [
+                {
+                  "id": "julius_caesar",
+                  "nome_it": "Giulio Cesare",
+                  "nome_key": "JuliusCaesar",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/JuliusCaesar.png",
+                  "src_originale": "Unit_JuliusCaesar.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 7,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "7.1",
+              "potenza": 50344,
+              "eroi": [
+                {
+                  "id": "william_wallace",
+                  "nome_it": "William Wallace",
+                  "nome_key": "WilliamWallace",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/WilliamWallace.png",
+                  "src_originale": "Unit_WilliamWallace.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "plato",
+                  "nome_it": "Platone",
+                  "nome_key": "Plato",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Plato.png",
+                  "src_originale": "Unit_Plato.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "margaret_i_of_denmark",
+                  "nome_it": "Margherita I di Danimarca",
+                  "nome_key": "MargaretIOfDenmark",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/MargaretIOfDenmark.png",
+                  "src_originale": "Unit_MargaretIOfDenmark.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tansen",
+                  "nome_it": "Mian Tansen",
+                  "nome_key": "Tansen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Tansen.png",
+                  "src_originale": "Unit_Tansen.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 8,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "8.1",
+              "potenza": 37500,
+              "eroi": [
+                {
+                  "id": "albert_einstein",
+                  "nome_it": "Albert Einstein",
+                  "nome_key": "AlbertEinstein",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/AlbertEinstein.png",
+                  "src_originale": "Unit_AlbertEinstein.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "philip_i_i_of_macedon",
+                  "nome_it": "Filippo II di Macedonia",
+                  "nome_key": "PhilipIIOfMacedon",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/PhilipIIOfMacedon.png",
+                  "src_originale": "Unit_PhilipIIOfMacedon.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "philip_i_i_of_macedon",
+                  "nome_it": "Filippo II di Macedonia",
+                  "nome_key": "PhilipIIOfMacedon",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/PhilipIIOfMacedon.png",
+                  "src_originale": "Unit_PhilipIIOfMacedon.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 9,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "9.1",
+              "potenza": 54161,
+              "eroi": [
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 10,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "10.1",
+              "potenza": 50994,
+              "eroi": [
+                {
+                  "id": "ramses_i_i",
+                  "nome_it": "Ramses II",
+                  "nome_key": "RamsesII",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/RamsesII.png",
+                  "src_originale": "Unit_RamsesII.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "spartacus",
+                  "nome_it": "Spartaco",
+                  "nome_key": "Spartacus",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Spartacus.png",
+                  "src_originale": "Unit_Spartacus.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "marie_curie",
+                  "nome_it": "Marie Curie",
+                  "nome_key": "MarieCurie",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/MarieCurie.png",
+                  "src_originale": "Unit_MarieCurie.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dracula",
+                  "nome_it": "Vlad Dracula",
+                  "nome_key": "Dracula",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/Dracula.png",
+                  "src_originale": "Unit_Dracula.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ramses_i_i",
+                  "nome_it": "Ramses II",
+                  "nome_key": "RamsesII",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/RamsesII.png",
+                  "src_originale": "Unit_RamsesII.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "william_wallace",
+                  "nome_it": "William Wallace",
+                  "nome_key": "WilliamWallace",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/WilliamWallace.png",
+                  "src_originale": "Unit_WilliamWallace.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 11,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "11.1",
+              "potenza": 47776,
+              "eroi": [
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "alexander_the_great",
+                  "nome_it": "Alessandro Magno",
+                  "nome_key": "AlexanderTheGreat",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/AlexanderTheGreat.png",
+                  "src_originale": "Unit_AlexanderTheGreat.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tomoe_gozen",
+                  "nome_it": "Tomoe Gozen",
+                  "nome_key": "TomoeGozen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TomoeGozen.png",
+                  "src_originale": "Unit_TomoeGozen.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 12,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "12.1",
+              "potenza": 53459,
+              "eroi": [
+                {
+                  "id": "hercules",
+                  "nome_it": "Ercole",
+                  "nome_key": "Hercules",
+                  "livello": 180,
+                  "abilita": 30,
+                  "img": "img/eroi/Hercules.png",
+                  "src_originale": "Unit_Hercules.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "mozart",
+                  "nome_it": "Wolfgang Amadeus Mozart",
+                  "nome_key": "Mozart",
+                  "livello": 180,
+                  "abilita": 1,
+                  "img": "img/eroi/Mozart.png",
+                  "src_originale": "Unit_Mozart.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 13,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "13.1",
+              "potenza": 58936,
+              "eroi": [
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "anne_bonny",
+                  "nome_it": "Anne Bonny",
+                  "nome_key": "AnneBonny",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AnneBonny.png",
+                  "src_originale": "Unit_AnneBonny.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 14,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "14.1",
+              "potenza": 55631,
+              "eroi": [
+                {
+                  "id": "achilles",
+                  "nome_it": "Achille",
+                  "nome_key": "Achilles",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/Achilles.png",
+                  "src_originale": "Unit_Achilles.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "van_helsing",
+                  "nome_it": "Abraham Van Helsing",
+                  "nome_key": "VanHelsing",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VanHelsing.png",
+                  "src_originale": "Unit_VanHelsing.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "blackbeard",
+                  "nome_it": "Barbanera",
+                  "nome_key": "Blackbeard",
+                  "livello": 180,
+                  "abilita": 1,
+                  "img": "img/eroi/Blackbeard.png",
+                  "src_originale": "Unit_Blackbeard.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 15,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "15.1",
+              "potenza": 54329,
+              "eroi": [
+                {
+                  "id": "medusa",
+                  "nome_it": "Medusa",
+                  "nome_key": "Medusa",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/Medusa.png",
+                  "src_originale": "Unit_Medusa.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "julius_caesar",
+                  "nome_it": "Giulio Cesare",
+                  "nome_key": "JuliusCaesar",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/JuliusCaesar.png",
+                  "src_originale": "Unit_JuliusCaesar.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hatshepsut",
+                  "nome_it": "Hatshepsut",
+                  "nome_key": "Hatshepsut",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Hatshepsut.png",
+                  "src_originale": "Unit_Hatshepsut.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "achilles",
+                  "nome_it": "Achille",
+                  "nome_key": "Achilles",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/Achilles.png",
+                  "src_originale": "Unit_Achilles.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 16,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "16.1",
+              "potenza": 46027,
+              "eroi": [
+                {
+                  "id": "confucius",
+                  "nome_it": "Confucio",
+                  "nome_key": "Confucius",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Confucius.png",
+                  "src_originale": "Unit_Confucius.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "benjamin_franklin",
+                  "nome_it": "Benjamin Franklin",
+                  "nome_key": "BenjaminFranklin",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/BenjaminFranklin.png",
+                  "src_originale": "Unit_BenjaminFranklin.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "confucius",
+                  "nome_it": "Confucio",
+                  "nome_key": "Confucius",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Confucius.png",
+                  "src_originale": "Unit_Confucius.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "bessie_coleman",
+                  "nome_it": "Bessie Coleman",
+                  "nome_key": "BessieColeman",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/BessieColeman.png",
+                  "src_originale": "Unit_BessieColeman.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 17,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "17.1",
+              "potenza": 58825,
+              "eroi": [
+                {
+                  "id": "anne_bonny",
+                  "nome_it": "Anne Bonny",
+                  "nome_key": "AnneBonny",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AnneBonny.png",
+                  "src_originale": "Unit_AnneBonny.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_pasteur",
+                  "nome_it": "Louis Pasteur",
+                  "nome_key": "LouisPasteur",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisPasteur.png",
+                  "src_originale": "Unit_LouisPasteur.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "thomas_alva_edison",
+                  "nome_it": "Thomas Alva Edison",
+                  "nome_key": "ThomasAlvaEdison",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/ThomasAlvaEdison.png",
+                  "src_originale": "Unit_ThomasAlvaEdison.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 18,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "18.1",
+              "potenza": 59512,
+              "eroi": [
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tiger_lily",
+                  "nome_it": "Giglio Tigrato",
+                  "nome_key": "TigerLily",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TigerLily.png",
+                  "src_originale": "Unit_TigerLily.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hatshepsut",
+                  "nome_it": "Hatshepsut",
+                  "nome_key": "Hatshepsut",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Hatshepsut.png",
+                  "src_originale": "Unit_Hatshepsut.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "florence_nightingale",
+                  "nome_it": "Florence Nightingale",
+                  "nome_key": "FlorenceNightingale",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/FlorenceNightingale.png",
+                  "src_originale": "Unit_FlorenceNightingale.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 19,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "19.1",
+              "potenza": 52202,
+              "eroi": [
+                {
+                  "id": "george_washington",
+                  "nome_it": "George Washington",
+                  "nome_key": "GeorgeWashington",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/GeorgeWashington.png",
+                  "src_originale": "Unit_GeorgeWashington.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "king_minos",
+                  "nome_it": "Re Minosse",
+                  "nome_key": "KingMinos",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/KingMinos.png",
+                  "src_originale": "Unit_KingMinos.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "jane_austen",
+                  "nome_it": "Jane Austen",
+                  "nome_key": "JaneAusten",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/JaneAusten.png",
+                  "src_originale": "Unit_JaneAusten.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "jane_austen",
+                  "nome_it": "Jane Austen",
+                  "nome_key": "JaneAusten",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/JaneAusten.png",
+                  "src_originale": "Unit_JaneAusten.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "jane_austen",
+                  "nome_it": "Jane Austen",
+                  "nome_key": "JaneAusten",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/JaneAusten.png",
+                  "src_originale": "Unit_JaneAusten.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 20,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "20.1",
+              "potenza": 55817,
+              "eroi": [
+                {
+                  "id": "plato",
+                  "nome_it": "Platone",
+                  "nome_key": "Plato",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Plato.png",
+                  "src_originale": "Unit_Plato.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "jane_austen",
+                  "nome_it": "Jane Austen",
+                  "nome_key": "JaneAusten",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/JaneAusten.png",
+                  "src_originale": "Unit_JaneAusten.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "albert_einstein",
+                  "nome_it": "Albert Einstein",
+                  "nome_key": "AlbertEinstein",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/AlbertEinstein.png",
+                  "src_originale": "Unit_AlbertEinstein.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tansen",
+                  "nome_it": "Mian Tansen",
+                  "nome_key": "Tansen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Tansen.png",
+                  "src_originale": "Unit_Tansen.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fase": 4,
+      "livelli": [
+        {
+          "livello": 1,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "1.1",
+              "potenza": 39415,
+              "eroi": [
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dracula",
+                  "nome_it": "Vlad Dracula",
+                  "nome_key": "Dracula",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/Dracula.png",
+                  "src_originale": "Unit_Dracula.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_pasteur",
+                  "nome_it": "Louis Pasteur",
+                  "nome_key": "LouisPasteur",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisPasteur.png",
+                  "src_originale": "Unit_LouisPasteur.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 2,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "2.1",
+              "potenza": 45776,
+              "eroi": [
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tiger_lily",
+                  "nome_it": "Giglio Tigrato",
+                  "nome_key": "TigerLily",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TigerLily.png",
+                  "src_originale": "Unit_TigerLily.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 3,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "3.1",
+              "potenza": 53348,
+              "eroi": [
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sir_lancelot",
+                  "nome_it": "Sir Lancillotto",
+                  "nome_key": "SirLancelot",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/SirLancelot.png",
+                  "src_originale": "Unit_SirLancelot.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tomoe_gozen",
+                  "nome_it": "Tomoe Gozen",
+                  "nome_key": "TomoeGozen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TomoeGozen.png",
+                  "src_originale": "Unit_TomoeGozen.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ludwig_van_beethoven",
+                  "nome_it": "Ludwig van Beethoven",
+                  "nome_key": "LudwigVanBeethoven",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LudwigVanBeethoven.png",
+                  "src_originale": "Unit_LudwigVanBeethoven.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 4,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "4.1",
+              "potenza": 34816,
+              "eroi": [
+                {
+                  "id": "william_wallace",
+                  "nome_it": "William Wallace",
+                  "nome_key": "WilliamWallace",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/WilliamWallace.png",
+                  "src_originale": "Unit_WilliamWallace.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 5,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "5.1",
+              "potenza": 34031,
+              "eroi": [
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "king_minos",
+                  "nome_it": "Re Minosse",
+                  "nome_key": "KingMinos",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/KingMinos.png",
+                  "src_originale": "Unit_KingMinos.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "medusa",
+                  "nome_it": "Medusa",
+                  "nome_key": "Medusa",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/Medusa.png",
+                  "src_originale": "Unit_Medusa.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hatshepsut",
+                  "nome_it": "Hatshepsut",
+                  "nome_key": "Hatshepsut",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Hatshepsut.png",
+                  "src_originale": "Unit_Hatshepsut.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "jane_austen",
+                  "nome_it": "Jane Austen",
+                  "nome_key": "JaneAusten",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/JaneAusten.png",
+                  "src_originale": "Unit_JaneAusten.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "charlemagne",
+                  "nome_it": "Carlo Magno",
+                  "nome_key": "Charlemagne",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Charlemagne.png",
+                  "src_originale": "Unit_Charlemagne.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 6,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "6.1",
+              "potenza": 44386,
+              "eroi": [
+                {
+                  "id": "qin_shi_huang",
+                  "nome_it": "Qin Shi Huang",
+                  "nome_key": "QinShiHuang",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QinShiHuang.png",
+                  "src_originale": "Unit_QinShiHuang.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "qin_shi_huang",
+                  "nome_it": "Qin Shi Huang",
+                  "nome_key": "QinShiHuang",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QinShiHuang.png",
+                  "src_originale": "Unit_QinShiHuang.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "king_minos",
+                  "nome_it": "Re Minosse",
+                  "nome_key": "KingMinos",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/KingMinos.png",
+                  "src_originale": "Unit_KingMinos.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "charlemagne",
+                  "nome_it": "Carlo Magno",
+                  "nome_key": "Charlemagne",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Charlemagne.png",
+                  "src_originale": "Unit_Charlemagne.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "george_washington",
+                  "nome_it": "George Washington",
+                  "nome_key": "GeorgeWashington",
+                  "livello": 180,
+                  "abilita": 31,
+                  "img": "img/eroi/GeorgeWashington.png",
+                  "src_originale": "Unit_GeorgeWashington.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 7,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "7.1",
+              "potenza": 56386,
+              "eroi": [
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "mozart",
+                  "nome_it": "Wolfgang Amadeus Mozart",
+                  "nome_key": "Mozart",
+                  "livello": 180,
+                  "abilita": 1,
+                  "img": "img/eroi/Mozart.png",
+                  "src_originale": "Unit_Mozart.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hercules",
+                  "nome_it": "Ercole",
+                  "nome_key": "Hercules",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Hercules.png",
+                  "src_originale": "Unit_Hercules.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "van_helsing",
+                  "nome_it": "Abraham Van Helsing",
+                  "nome_key": "VanHelsing",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VanHelsing.png",
+                  "src_originale": "Unit_VanHelsing.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "achilles",
+                  "nome_it": "Achille",
+                  "nome_key": "Achilles",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Achilles.png",
+                  "src_originale": "Unit_Achilles.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_elizabeth_i",
+                  "nome_it": "Regina Elisabetta I",
+                  "nome_key": "QueenElizabethI",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/QueenElizabethI.png",
+                  "src_originale": "Unit_QueenElizabethI.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 8,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "8.1",
+              "potenza": 72952,
+              "eroi": [
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_elizabeth_i",
+                  "nome_it": "Regina Elisabetta I",
+                  "nome_key": "QueenElizabethI",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/QueenElizabethI.png",
+                  "src_originale": "Unit_QueenElizabethI.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ramses_i_i",
+                  "nome_it": "Ramses II",
+                  "nome_key": "RamsesII",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/RamsesII.png",
+                  "src_originale": "Unit_RamsesII.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "achilles",
+                  "nome_it": "Achille",
+                  "nome_key": "Achilles",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Achilles.png",
+                  "src_originale": "Unit_Achilles.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "william_wallace",
+                  "nome_it": "William Wallace",
+                  "nome_key": "WilliamWallace",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/WilliamWallace.png",
+                  "src_originale": "Unit_WilliamWallace.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "anne_bonny",
+                  "nome_it": "Anne Bonny",
+                  "nome_key": "AnneBonny",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AnneBonny.png",
+                  "src_originale": "Unit_AnneBonny.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tansen",
+                  "nome_it": "Mian Tansen",
+                  "nome_key": "Tansen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Tansen.png",
+                  "src_originale": "Unit_Tansen.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 9,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "9.1",
+              "potenza": 51223,
+              "eroi": [
+                {
+                  "id": "confucius",
+                  "nome_it": "Confucio",
+                  "nome_key": "Confucius",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Confucius.png",
+                  "src_originale": "Unit_Confucius.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "benjamin_franklin",
+                  "nome_it": "Benjamin Franklin",
+                  "nome_key": "BenjaminFranklin",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/BenjaminFranklin.png",
+                  "src_originale": "Unit_BenjaminFranklin.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "bessie_coleman",
+                  "nome_it": "Bessie Coleman",
+                  "nome_key": "BessieColeman",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/BessieColeman.png",
+                  "src_originale": "Unit_BessieColeman.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "bessie_coleman",
+                  "nome_it": "Bessie Coleman",
+                  "nome_key": "BessieColeman",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/BessieColeman.png",
+                  "src_originale": "Unit_BessieColeman.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "bessie_coleman",
+                  "nome_it": "Bessie Coleman",
+                  "nome_key": "BessieColeman",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/BessieColeman.png",
+                  "src_originale": "Unit_BessieColeman.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "spartacus",
+                  "nome_it": "Spartaco",
+                  "nome_key": "Spartacus",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Spartacus.png",
+                  "src_originale": "Unit_Spartacus.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dracula",
+                  "nome_it": "Vlad Dracula",
+                  "nome_key": "Dracula",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Dracula.png",
+                  "src_originale": "Unit_Dracula.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "thomas_alva_edison",
+                  "nome_it": "Thomas Alva Edison",
+                  "nome_key": "ThomasAlvaEdison",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/ThomasAlvaEdison.png",
+                  "src_originale": "Unit_ThomasAlvaEdison.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 10,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "10.1",
+              "potenza": 70059,
+              "eroi": [
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "abraham_lincoln",
+                  "nome_it": "Abraham Lincoln",
+                  "nome_key": "AbrahamLincoln",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/AbrahamLincoln.png",
+                  "src_originale": "Unit_AbrahamLincoln.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "leif_erikson",
+                  "nome_it": "Leif Erikson",
+                  "nome_key": "LeifErikson",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LeifErikson.png",
+                  "src_originale": "Unit_LeifErikson.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "plato",
+                  "nome_it": "Platone",
+                  "nome_key": "Plato",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Plato.png",
+                  "src_originale": "Unit_Plato.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "albert_einstein",
+                  "nome_it": "Albert Einstein",
+                  "nome_key": "AlbertEinstein",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/AlbertEinstein.png",
+                  "src_originale": "Unit_AlbertEinstein.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "confucius",
+                  "nome_it": "Confucio",
+                  "nome_key": "Confucius",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Confucius.png",
+                  "src_originale": "Unit_Confucius.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "marie_curie",
+                  "nome_it": "Marie Curie",
+                  "nome_key": "MarieCurie",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/MarieCurie.png",
+                  "src_originale": "Unit_MarieCurie.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 11,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "11.1",
+              "potenza": 34945,
+              "eroi": [
+                {
+                  "id": "albert_einstein",
+                  "nome_it": "Albert Einstein",
+                  "nome_key": "AlbertEinstein",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/AlbertEinstein.png",
+                  "src_originale": "Unit_AlbertEinstein.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tansen",
+                  "nome_it": "Mian Tansen",
+                  "nome_key": "Tansen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Tansen.png",
+                  "src_originale": "Unit_Tansen.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ramses_i_i",
+                  "nome_it": "Ramses II",
+                  "nome_key": "RamsesII",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/RamsesII.png",
+                  "src_originale": "Unit_RamsesII.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "margaret_i_of_denmark",
+                  "nome_it": "Margherita I di Danimarca",
+                  "nome_key": "MargaretIOfDenmark",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/MargaretIOfDenmark.png",
+                  "src_originale": "Unit_MargaretIOfDenmark.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "philip_i_i_of_macedon",
+                  "nome_it": "Filippo II di Macedonia",
+                  "nome_key": "PhilipIIOfMacedon",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/PhilipIIOfMacedon.png",
+                  "src_originale": "Unit_PhilipIIOfMacedon.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "philip_i_i_of_macedon",
+                  "nome_it": "Filippo II di Macedonia",
+                  "nome_key": "PhilipIIOfMacedon",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/PhilipIIOfMacedon.png",
+                  "src_originale": "Unit_PhilipIIOfMacedon.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 12,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "12.1",
+              "potenza": 31386,
+              "eroi": [
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hatshepsut",
+                  "nome_it": "Hatshepsut",
+                  "nome_key": "Hatshepsut",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Hatshepsut.png",
+                  "src_originale": "Unit_Hatshepsut.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "florence_nightingale",
+                  "nome_it": "Florence Nightingale",
+                  "nome_key": "FlorenceNightingale",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/FlorenceNightingale.png",
+                  "src_originale": "Unit_FlorenceNightingale.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 13,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "13.1",
+              "potenza": 52377,
+              "eroi": [
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "king_minos",
+                  "nome_it": "Re Minosse",
+                  "nome_key": "KingMinos",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/KingMinos.png",
+                  "src_originale": "Unit_KingMinos.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "blackbeard",
+                  "nome_it": "Barbanera",
+                  "nome_key": "Blackbeard",
+                  "livello": 180,
+                  "abilita": 1,
+                  "img": "img/eroi/Blackbeard.png",
+                  "src_originale": "Unit_Blackbeard.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sir_lancelot",
+                  "nome_it": "Sir Lancillotto",
+                  "nome_key": "SirLancelot",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/SirLancelot.png",
+                  "src_originale": "Unit_SirLancelot.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 14,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "14.1",
+              "potenza": 69826,
+              "eroi": [
+                {
+                  "id": "lagertha",
+                  "nome_it": "Lagertha",
+                  "nome_key": "Lagertha",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Lagertha.png",
+                  "src_originale": "Unit_Lagertha.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dracula",
+                  "nome_it": "Vlad Dracula",
+                  "nome_key": "Dracula",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Dracula.png",
+                  "src_originale": "Unit_Dracula.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "spartacus",
+                  "nome_it": "Spartaco",
+                  "nome_key": "Spartacus",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Spartacus.png",
+                  "src_originale": "Unit_Spartacus.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "bessie_coleman",
+                  "nome_it": "Bessie Coleman",
+                  "nome_key": "BessieColeman",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/BessieColeman.png",
+                  "src_originale": "Unit_BessieColeman.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "marie_curie",
+                  "nome_it": "Marie Curie",
+                  "nome_key": "MarieCurie",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/MarieCurie.png",
+                  "src_originale": "Unit_MarieCurie.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "marie_curie",
+                  "nome_it": "Marie Curie",
+                  "nome_key": "MarieCurie",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/MarieCurie.png",
+                  "src_originale": "Unit_MarieCurie.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_pasteur",
+                  "nome_it": "Louis Pasteur",
+                  "nome_key": "LouisPasteur",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisPasteur.png",
+                  "src_originale": "Unit_LouisPasteur.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 15,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "15.1",
+              "potenza": 57061,
+              "eroi": [
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "medusa",
+                  "nome_it": "Medusa",
+                  "nome_key": "Medusa",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Medusa.png",
+                  "src_originale": "Unit_Medusa.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "menes",
+                  "nome_it": "Menes",
+                  "nome_key": "Menes",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Menes.png",
+                  "src_originale": "Unit_Menes.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "florence_nightingale",
+                  "nome_it": "Florence Nightingale",
+                  "nome_key": "FlorenceNightingale",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/FlorenceNightingale.png",
+                  "src_originale": "Unit_FlorenceNightingale.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "leonardo_da_vinci",
+                  "nome_it": "Leonardo da Vinci",
+                  "nome_key": "LeonardoDaVinci",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/LeonardoDaVinci.png",
+                  "src_originale": "Unit_LeonardoDaVinci.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 16,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "16.1",
+              "potenza": 64248,
+              "eroi": [
+                {
+                  "id": "ragnar_lodbrok",
+                  "nome_it": "Ragnar Lodbrok",
+                  "nome_key": "RagnarLodbrok",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/RagnarLodbrok.png",
+                  "src_originale": "Unit_RagnarLodbrok.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tiger_lily",
+                  "nome_it": "Giglio Tigrato",
+                  "nome_key": "TigerLily",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TigerLily.png",
+                  "src_originale": "Unit_TigerLily.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "florence_nightingale",
+                  "nome_it": "Florence Nightingale",
+                  "nome_key": "FlorenceNightingale",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/FlorenceNightingale.png",
+                  "src_originale": "Unit_FlorenceNightingale.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "medusa",
+                  "nome_it": "Medusa",
+                  "nome_key": "Medusa",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Medusa.png",
+                  "src_originale": "Unit_Medusa.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 17,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "17.1",
+              "potenza": 71758,
+              "eroi": [
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "dartagnan",
+                  "nome_it": "D'Artagnan",
+                  "nome_key": "DArtagnan",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/DArtagnan.png",
+                  "src_originale": "Unit_DArtagnan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "leif_erikson",
+                  "nome_it": "Leif Erikson",
+                  "nome_key": "LeifErikson",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LeifErikson.png",
+                  "src_originale": "Unit_LeifErikson.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "philip_i_i_of_macedon",
+                  "nome_it": "Filippo II di Macedonia",
+                  "nome_key": "PhilipIIOfMacedon",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/PhilipIIOfMacedon.png",
+                  "src_originale": "Unit_PhilipIIOfMacedon.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "plato",
+                  "nome_it": "Platone",
+                  "nome_key": "Plato",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Plato.png",
+                  "src_originale": "Unit_Plato.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "napoleon_bonaparte",
+                  "nome_it": "Napoleone Bonaparte",
+                  "nome_key": "NapoleonBonaparte",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/NapoleonBonaparte.png",
+                  "src_originale": "Unit_NapoleonBonaparte.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "william_wallace",
+                  "nome_it": "William Wallace",
+                  "nome_key": "WilliamWallace",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/WilliamWallace.png",
+                  "src_originale": "Unit_WilliamWallace.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tansen",
+                  "nome_it": "Mian Tansen",
+                  "nome_key": "Tansen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Tansen.png",
+                  "src_originale": "Unit_Tansen.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 18,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "18.1",
+              "potenza": 66735,
+              "eroi": [
+                {
+                  "id": "hua_mulan",
+                  "nome_it": "Hua Mulan",
+                  "nome_key": "HuaMulan",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/HuaMulan.png",
+                  "src_originale": "Unit_HuaMulan.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "menes",
+                  "nome_it": "Menes",
+                  "nome_key": "Menes",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Menes.png",
+                  "src_originale": "Unit_Menes.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "leonardo_da_vinci",
+                  "nome_it": "Leonardo da Vinci",
+                  "nome_key": "LeonardoDaVinci",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/LeonardoDaVinci.png",
+                  "src_originale": "Unit_LeonardoDaVinci.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "achilles",
+                  "nome_it": "Achille",
+                  "nome_key": "Achilles",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Achilles.png",
+                  "src_originale": "Unit_Achilles.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "van_helsing",
+                  "nome_it": "Abraham Van Helsing",
+                  "nome_key": "VanHelsing",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VanHelsing.png",
+                  "src_originale": "Unit_VanHelsing.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "julius_caesar",
+                  "nome_it": "Giulio Cesare",
+                  "nome_key": "JuliusCaesar",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/JuliusCaesar.png",
+                  "src_originale": "Unit_JuliusCaesar.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "queen_boudicca",
+                  "nome_it": "Regina Boudicca",
+                  "nome_key": "QueenBoudicca",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/QueenBoudicca.png",
+                  "src_originale": "Unit_QueenBoudicca.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hercules",
+                  "nome_it": "Ercole",
+                  "nome_key": "Hercules",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Hercules.png",
+                  "src_originale": "Unit_Hercules.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "vincent_van_gogh",
+                  "nome_it": "Vincent van Gogh",
+                  "nome_key": "VincentVanGogh",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/VincentVanGogh.png",
+                  "src_originale": "Unit_VincentVanGogh.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 19,
+          "boss": false,
+          "ondate": [
+            {
+              "numero": "19.1",
+              "potenza": 62529,
+              "eroi": [
+                {
+                  "id": "king_minos",
+                  "nome_it": "Re Minosse",
+                  "nome_key": "KingMinos",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/KingMinos.png",
+                  "src_originale": "Unit_KingMinos.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "joan_of_arc",
+                  "nome_it": "Giovanna d'Arco",
+                  "nome_key": "JoanOfArc",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/JoanOfArc.png",
+                  "src_originale": "Unit_JoanOfArc.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "charlemagne",
+                  "nome_it": "Carlo Magno",
+                  "nome_key": "Charlemagne",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Charlemagne.png",
+                  "src_originale": "Unit_Charlemagne.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sir_lancelot",
+                  "nome_it": "Sir Lancillotto",
+                  "nome_key": "SirLancelot",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/SirLancelot.png",
+                  "src_originale": "Unit_SirLancelot.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "george_washington",
+                  "nome_it": "George Washington",
+                  "nome_key": "GeorgeWashington",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/GeorgeWashington.png",
+                  "src_originale": "Unit_GeorgeWashington.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "alexander_the_great",
+                  "nome_it": "Alessandro Magno",
+                  "nome_key": "AlexanderTheGreat",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/AlexanderTheGreat.png",
+                  "src_originale": "Unit_AlexanderTheGreat.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "alexander_the_great",
+                  "nome_it": "Alessandro Magno",
+                  "nome_key": "AlexanderTheGreat",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/AlexanderTheGreat.png",
+                  "src_originale": "Unit_AlexanderTheGreat.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "louis_x_i_v",
+                  "nome_it": "Luigi XIV",
+                  "nome_key": "LouisXIV",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LouisXIV.png",
+                  "src_originale": "Unit_LouisXIV.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "amelia_earhart",
+                  "nome_it": "Amelia Earhart",
+                  "nome_key": "AmeliaEarhart",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/AmeliaEarhart.png",
+                  "src_originale": "Unit_AmeliaEarhart.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ludwig_van_beethoven",
+                  "nome_it": "Ludwig van Beethoven",
+                  "nome_key": "LudwigVanBeethoven",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LudwigVanBeethoven.png",
+                  "src_originale": "Unit_LudwigVanBeethoven.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "livello": 20,
+          "boss": true,
+          "ondate": [
+            {
+              "numero": "20.1",
+              "potenza": 113541,
+              "eroi": [
+                {
+                  "id": "attila_the_hun",
+                  "nome_it": "Attila l'Unno",
+                  "nome_key": "AttilaTheHun",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/AttilaTheHun.png",
+                  "src_originale": "Unit_AttilaTheHun.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sun_tzu",
+                  "nome_it": "Sun Tzu",
+                  "nome_key": "SunTzu",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/SunTzu.png",
+                  "src_originale": "Unit_SunTzu.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "cleopatra",
+                  "nome_it": "Cleopatra",
+                  "nome_key": "Cleopatra",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/Cleopatra.png",
+                  "src_originale": "Unit_Cleopatra.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "jane_austen",
+                  "nome_it": "Jane Austen",
+                  "nome_key": "JaneAusten",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/JaneAusten.png",
+                  "src_originale": "Unit_JaneAusten.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "george_washington",
+                  "nome_it": "George Washington",
+                  "nome_key": "GeorgeWashington",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/GeorgeWashington.png",
+                  "src_originale": "Unit_GeorgeWashington.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "amelia_earhart",
+                  "nome_it": "Amelia Earhart",
+                  "nome_key": "AmeliaEarhart",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/AmeliaEarhart.png",
+                  "src_originale": "Unit_AmeliaEarhart.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tomoe_gozen",
+                  "nome_it": "Tomoe Gozen",
+                  "nome_key": "TomoeGozen",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TomoeGozen.png",
+                  "src_originale": "Unit_TomoeGozen.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sir_lancelot",
+                  "nome_it": "Sir Lancillotto",
+                  "nome_key": "SirLancelot",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/SirLancelot.png",
+                  "src_originale": "Unit_SirLancelot.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "tiger_lily",
+                  "nome_it": "Giglio Tigrato",
+                  "nome_key": "TigerLily",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/TigerLily.png",
+                  "src_originale": "Unit_TigerLily.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "alexander_the_great",
+                  "nome_it": "Alessandro Magno",
+                  "nome_key": "AlexanderTheGreat",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/AlexanderTheGreat.png",
+                  "src_originale": "Unit_AlexanderTheGreat.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "sir_lancelot",
+                  "nome_it": "Sir Lancillotto",
+                  "nome_key": "SirLancelot",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/SirLancelot.png",
+                  "src_originale": "Unit_SirLancelot.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "hatshepsut",
+                  "nome_it": "Hatshepsut",
+                  "nome_key": "Hatshepsut",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/Hatshepsut.png",
+                  "src_originale": "Unit_Hatshepsut.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "ludwig_van_beethoven",
+                  "nome_it": "Ludwig van Beethoven",
+                  "nome_key": "LudwigVanBeethoven",
+                  "livello": 140,
+                  "abilita": 25,
+                  "img": "img/eroi/LudwigVanBeethoven.png",
+                  "src_originale": "Unit_LudwigVanBeethoven.png",
+                  "img_presente": true
+                },
+                {
+                  "id": "robin_hood",
+                  "nome_it": "Robin Hood",
+                  "nome_key": "RobinHood",
+                  "livello": 180,
+                  "abilita": 32,
+                  "img": "img/eroi/RobinHood.png",
+                  "src_originale": "Unit_RobinHood.png",
+                  "img_presente": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
